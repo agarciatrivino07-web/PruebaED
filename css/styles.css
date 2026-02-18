@@ -16,9 +16,18 @@
 }
 .c1{
     height: 15cm;
-    width: 10cm;
-   
-    
+    width: 10cm; 
+}
+#navbar{
+    scroll-timeline: unset;
+}
 
-    
+
+
+.boton{
+    align-items: center;
+}
+
+#card{
+    background-color: black;
 }
