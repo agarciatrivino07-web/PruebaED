@@ -1,0 +1,24 @@
+#titulo{
+    text-align: center;
+    color: white;
+}
+.parrafo{
+    text-align: center;
+    color:white;
+
+}
+
+.container{
+    display: flex;
+    height: 10cm;
+    width: auto;
+    align-items: flex-start;
+}
+.c1{
+    height: 15cm;
+    width: 10cm;
+   
+    
+
+    
+}
