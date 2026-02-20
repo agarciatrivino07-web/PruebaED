@@ -22,11 +22,35 @@
 
 
 .boton{
-    align-items: center;
+    align-items: end;
 }
 
 .fot{
     text-align: center;
 }
 
+.circulo{
+    width: 2cm;
+    height: 2cm;
+    border-radius: 50%;
+}
+.nombre{
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.icono3{
+    font-size: 2em;
+    color:yellow;
+    background-repeat: repeat-x;
+}
+.icono3::before{
+    content: "★★★★★";
+}
 
+.texto{
+    text-align: center;
+}
+
+h2{
+    font-family: 'Times New Roman', Times, serif;
+}
