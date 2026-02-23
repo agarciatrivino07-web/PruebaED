@@ -57,12 +57,21 @@ h2{
     font-family: 'Times New Roman', Times, serif;
 }
 .icono4{
-    background-color: rgb(1, 83, 207);
-    font-size: 3rem;
+    
+    font-size: 2rem;
     border-radius: 30%;
     word-spacing: 1cm;
 }
 .icono2 {
     font: 0.5cm;
     color: black;
+}
+
+
+#confirm{
+    text-align: center;
+}
+#aside{
+    display: flex;
+    justify-content: right;
 }

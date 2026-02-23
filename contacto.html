@@ -23,116 +23,223 @@
     </head>
 
     <body>
-        <header>
-            <!-- place navbar here -->
-        </header>
-        <main>
-            <div class="sticky-top">
-                <nav class="navbar  bg-primary bg-tertiary">
-                    <div>
-                        <nav class="navbar-brand">
-                            <i class="bi bi-airplane icono"></i>
-                            <span class="navbar-brand mb-0 h1 text-white">Destinos del mundo</span>
-        
-                        </nav>
-                    </div>
-        
+        <header class="sticky-top">
+            <nav class="navbar  bg-primary bg-tertiary">
+                <div>
                     <nav class="navbar-brand">
-                        <div class="container-fluid">
-                            <a class="navbar-brand text-white" href="index.html">Inicio</a>
-                            <a class="navbar-brand text-white" href="destinos.html">Destinos</a>
-                            <a class="navbar-brand text-white" href="contacto.html">Contacto</a>
-                            <button type="button" class="btn btn-warning">
-                                <i class="bi bi-calendar-check icono2"></i>
-                                Reservar ahora
+                        <i class="bi bi-airplane icono"></i>
+                        <span class="navbar-brand mb-0 h1 text-white">Destinos del mundo</span>
         
-                            </button>
-                        </div>
                     </nav>
+                </div>
+        
+                <nav class="navbar-brand">
+                    <div class="container-fluid">
+                        <a class="navbar-brand text-white" href="index.html">Inicio</a>
+                        <a class="navbar-brand text-white" href="destinos.html">Destinos</a>
+                        <a class="navbar-brand text-white" href="contacto.html">Contacto</a>
+                        <button type="button" class="btn btn-warning">
+                            <i class="bi bi-calendar-check icono2"></i>
+                            Reservar ahora
+        
+                        </button>
+                    </div>
                 </nav>
-            </div>
+            </nav>
+        
+        </header>
 
 
 
-            <section>
-                <div class="row">
-                    <div class="col-3 col-lg-3 offset-lg-1 ">
+
+        <main>
+
+
+            <div class="d-flex">
+                <form>
+            
+                    <div class="row">
                         <h1>Envíanos un mensaje</h1>
 
-                        <form>
-                            <div class="mb-2">
-                                <label for="exampleInputEmail1" class="form-label">Email address</label>
-                                <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                                <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
-                            </div>
-                            <div class="mb-2">
-                                <label for="exampleInputPassword1" class="form-label">Password</label>
-                                <input type="password" class="form-control" id="exampleInputPassword1">
-                            </div>
-                            <div class="mb-2 form-check">
-                                <input type="checkbox" class="form-check-input" id="exampleCheck1">
-                                <label class="form-check-label" for="exampleCheck1">Check me out</label>
-                            </div>
-                            <button type="submit" class="btn btn-primary">Submit</button>
-                        </form>
-                    </div>
+                        <div class="p-5 w-100">
+                            <div class="row">
 
-                    <div class="col-3 col-lg-3 offset-lg-1 ">
-                        <h1>Información de contacto</h1>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label" >Nombre Completo</label>
+                                    <input type="text" name="nombre" required class="form-control">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="exampleInputEmail1" class="form-label">Email</label>
+                                    <input type="email" name="email" required class="form-control">
+                                   
+                                </div>
+                            </div>
 
-                        <form>
-                            <div class="mb-2">
-                                <i class="bi bi-geo-alt icono4"></i>
-                                <b>Dirección</b>
-                                <p>Calle Falsa 123 <br> 28001 Madrid, España</p>
+                            <div class="row">
 
+                                <div class="col-md-6 mb-3">
+                                    <label>Telefono</label>
+                                    <input type="number" required name="telefono"   placeholder="+34 600 000 000">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label>Destinos de interes</label>
+                                    <select name="Destinos" required>
+                                        <option selected disabled value="Selecciona una opcion">Selecciona una opción</option>
+                                        <option value="Playa">Playa</option>
+                                        <option value="Montaña">Montaña</option>
+                                        <option value="Aventura">Aventura</option>
+                                        <option value="Turismo">Turismo</option>
+                                    </select>
+
+                                </div>
+                            </div>
+                            <div class="row">
+
+                                <div class="col-md-6 mb-3">
+                                    <label class="col-form-label"> Personas</label>
+                                    <input  type="number" step="2" min="0" max="10" required>
+                                    <sub>Máximo 10 personas</sub>
+                                </div>
                                 
-                            </div>
-                            <div class="mb-2">
-                                <i class="bi bi-telephone-fill icono4"></i>
-                                <b>Teléfono</b>
-                                <p>+ 34 900 123 456 <br> +34 900 123 457</p>
-
-                                
-                            </div>
-                            <div class="mb-2">
-                                <i class="bi bi-envelope icono4"></i>
-                                <b>Email</b>
-                                <p>info@destinosdelmundo.com <br> reservas@destinosdelmundo.com</p>
-                                
-                            </div>
-                            <div class="mb-2">
-                                <i class="bi bi-calendar-week icono4"></i>
-                                <b>Horario</b>
-                                <p>Lunes - Viernes: 9:00 - 20:00 <br> Sabados: 10:00 - 14:00 <br> Domingos: Cerrado</p>
-                                
+                                <div class="col-md-6 mb-3">
+                                    <label class="col-form-label">Fecha de viaje:</label>
+                                    <input class="date-select" type="date" min="2026-02-23" max="2027-01-01">
+                                </div>
                             </div>
 
-                            <div id="mapa">
-                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97019.03465035652!2d-3.6259195000000135!3d40.545017150000014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422cf2fd5b9967%3A0xd2005721bf861e1d!2sAlcobendas%2C%20Madrid!5e0!3m2!1ses!2ses!4v1771591574929!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                                <h2>Siguemos en redes sociales</h2>
-                                <button type="submit" class="btn-primary" >
-                                    <link rel="stylesheet" href="https://es-es.facebook.com/">
-                                    Faccebook
-                                </button>
-                                
-                            </div>
 
+                        
+
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+
+                                    <label>Mensaje o consulta</label>
+                                    <br>
+                                    <textarea name="mensaje" rows="5" cols="40"> Tus dudas</textarea>
+                                </div>
+
+
+                               
+
+                               
                             
+                            </div> 
 
-                        </form>
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Deseo recibir ofertas por correo</label>
+                            <br>
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Acepto la politica de privacidad</label>
+                            
+                            
+                        </div>
+
+                        
+
+
+
+
+
+
+                        
+
+                        <a class="btn btn-primary" href="respuesta.html" role="button" type="submit">Enviar</a>
+
+
                     </div>
+                </form>
+            
+                
+            
+            
 
 
+                <div class="row">
+                    <div class="p-5 w-100">
 
+                
+                        <h1>Información de contacto</h1>
+                        <div class="mb-1">
+                            <button type="button" class="btn btn-primary">
+                                <i class="bi bi-geo-alt icono4"></i>
+                            </button>
+                            <b>Dirección</b>
+                            <p>Calle Falsa 123<br>28001 Madrid, España</p>
+            
+                        </div>
+                        <div class="mb-2">
+                            <button type="button" class="btn btn-primary">
+                                <i class="bi bi-telephone-fill icono4"></i>
+                            </button>
+                            <b>Teléfono</b>
+                            <p>+ 34 900 123 456 <br> +34 900 123 457</p>
+            
+            
+                        </div>
+                        <div class="mb-2">
+                            <button type="button" class="btn btn-primary">
+                                <i class="bi bi-envelope icono4"></i>
+                            </button>
+            
+                            <b>Email</b>
+                            <p>info@destinosdelmundo.com <br> reservas@destinosdelmundo.com</p>
+            
+                        </div>
+                        <div class="mb-2">
+                            <button type="button" class="btn btn-primary">
+                                <i class="bi bi-calendar-week icono4"></i>
+                            </button>
+            
+                            <b>Horario</b>
+                            <p>Lunes - Viernes: 9:00 - 20:00 <br> Sabados: 10:00 - 14:00 <br> Domingos: Cerrado</p>
+            
+                        </div>
+                        <hr>
+            
+                        <div id="mapa">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97019.03465035652!2d-3.6259195000000135!3d40.545017150000014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422cf2fd5b9967%3A0xd2005721bf861e1d!2sAlcobendas%2C%20Madrid!5e0!3m2!1ses!2ses!4v1771591574929!5m2!1ses!2ses"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <h2>Siguemos en redes sociales</h2>
+                            <button type="submit" class="btn-primary">
+                                <link rel="stylesheet" href="https://es-es.facebook.com/">
+                                Faccebook
+                            </button>
+            
+                        </div>
+                    </div>
+        
                 </div>
-            </section>
-
-            
 
 
-            
+
+
+            </div>
+        
         </main>
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
         <footer class="bd-footer bg-body-tertiary">
             <div class="container-fluid bg-dark py-4 py-md-5 px-4 px-md-3 text-body-white">
                 <div class="row text-white">
