@@ -36,9 +36,10 @@
                         <a class="navbar-brand text-white" href="index.html">Inicio</a>
                         <a class="navbar-brand text-white" href="destinos.html">Destinos</a>
                         <a class="navbar-brand text-white" href="contacto.html">Contacto</a>
-                        <button type="button" class="btn btn-warning">
-                            <i class="bi bi-calendar-check icono2"></i>
+                        <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#exampleModal"
+                            data-bs-whatever="">
                             Reservar ahora
+                            <i class="bi bi-calendar-check icono2"></i>
                         </button>
                     </div>
                 </nav>
@@ -247,6 +248,63 @@
             integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
             crossorigin="anonymous"
         ></script>
+
+        <!-- Boton de reserva, desplieque de formulario-->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true"
+            style="display: none;">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Reserva rapida</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <form  action="mailto:agarciatrivino07@gmail.com" method="post" enctype="text/plain" >
+                            <div class="mb-3">
+                                <label for="recipient-name" class="col-form-label">Nombre completo:</label>
+                                <input type="text" placeholder="Nombre y apellidos" name="usuario_nombre" class="form-control" id="recipient-name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message-text" class="col-form-label">Email:</label>
+                                <input required type="email" name="email" class="form-control" id="message-text"></input>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message-text" class="col-form-label">Destino:</label>
+                                <select required class="form-select">
+                                    <option selected disabled>Selecciona una opcion</option>
+                                    <option>Paris, Francia</option>
+                                    <option>Phuket, Tailandia</option>
+                                    <option>Reikiavik, Islandia</option>
+                                    <option>Tokio, Japón</option>
+                                    <option>Maldivas</option>
+                                    <option>Machu Picchu, Perú</option>
+                                    <!--Esta por determinar-->
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="col-form-label">Fecha de viaje:</label>
+                                <input class="date-select" type="date" min="2026-02-23" max="2027-01-01">
+                                
+                            </div>
+                            <div class="mb-3">
+                                <label class="col-form-label"> Personas</label>
+                                <input type="number" step="2" min="0" max="10">
+                                <sub>Máximo 10 personas</sub>
+                            </div>
+                            
+                            <div>
+                                <input type="checkbox" required>Acepto los terminos y condiciones
+                            </div>
+                            <div class="modal-footer">
+                                <button type="cancelar" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                                <a class="btn btn-primary" href="respuesta.html" role="button">Enviar</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
     </body>
 </html>
 
