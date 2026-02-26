@@ -10,16 +10,17 @@
 
         <!-- Bootstrap CSS v5.2.1 -->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
-
-        
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
             integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
             crossorigin="anonymous">
         </script>
+        
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
+
+        
         <meta name="viewport">
 
         <link rel="stylesheet" href="css/styles.css">
@@ -29,28 +30,35 @@
     
     <body class="m-0 border-0 bd-example m-0 border-0">
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
         <header class="sticky-top">
-            <nav class="navbar bg-primary bg-tertiary ">
-                <nav class="navbar-brand m-2">
-                    <i class="bi bi-airplane icono"></i>
-                    <span class="navbar-brand h1 text-white">Destinos del mundo</span>
-            
-                </nav>
-                <nav class="navbar-brand">
-                    <div class="container-fluid">
-                        <a class="navbar-brand text-white" href="index.html">Inicio</a>
-                        <a class="navbar-brand text-white" href="destinos.html">Destinos</a>
-                        <a class="navbar-brand text-white" href="contacto.html">Contacto</a>
-                        <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#exampleModal"
-                            data-bs-whatever="">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+                <div class="container-fluid">
+                    <a class="navbar-brand fw-bold">
+                        <i class="bi bi-airplane icono"></i>
+                        Destinos del mundo
+                    </a>
+                    
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                        </ul>
+                        <button class="btn btn-warning ms-lg-3" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                            <i class="bi bi-calendar-week"></i>
                             Reservar ahora
-                            <i class="bi bi-calendar-check icono2"></i>
                         </button>
                     </div>
-                </nav>
+                </div>
             </nav>
-
         </header>
+
         <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-indicators">
                 <div class="card mb-3 row-lg-7">
@@ -112,7 +120,7 @@
                         <img src="img/paris.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
                             <div class="flex">
-                                <h5 class="card-title">París, Francia <span class="badge text-bg-secondary">Ciudad</span></h5>
+                                <h5 class="card-title">París, Francia <span class="badge text-bg-success">Ciudad</span></h5>
                                 <p>La ciudad del amor te espera con sus monumentos icónicos y gstronomia excepcional.</p>
                             </div>
                             <div class="flex">
@@ -135,7 +143,7 @@
                         <img src="img/tailandia.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
                             <div class="flex">
-                                <h5 class="card-title">Phuket, Talandia <span class="badge text-bg-secondary">Playa</span></h5>
+                                <h5 class="card-title">Phuket, Talandia <span class="badge text-bg-info">Playa</span></h5>
                                 <p>Playas de ensueño, templos budistas y un acultura fascinante te esperan</p>
                             </div>
                             <div class="flex">
@@ -159,7 +167,7 @@
                         <img src="img/islandia.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
                             <div class="flex">
-                                <h5 class="card-title">Reikiavik, Islandia <span class="badge text-bg-secondary">Aventura</span></h5>
+                                <h5 class="card-title">Reikiavik, Islandia <span class="badge text-bg-danger">Aventura</span></h5>
                                 <p>Auroras boreales, glaciares y paisajes volcánicos únicos en el mundo</p>
                             </div>
                             <div class="flex">
@@ -179,11 +187,11 @@
 
                 <div class="col">
                     <div class="card h-100" >
-                        <img src="img/islandia.jpg" class="card-img-top" alt="...">
+                        <img src="img/madrid.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
                             <div class="flex">
-                                <h5 class="card-title">Reikiavik, Islandia <span class="badge text-bg-secondary">Aventura</span></h5>
-                                <p>Auroras boreales, glaciares y paisajes volcánicos únicos en el mundo</p>
+                                <h5 class="card-title">Madrid, España <span class="badge text-bg-success">Ciudad</span></h5>
+                                <p>Disfruta de la mejor gastronomía, museos de clase mundial como el Prado y la vibrante vida nocturna de la capital</p>
                             </div>
                             <div class="flex">
                                 <p>Valoracion</p>
@@ -192,7 +200,29 @@
                                 <div class="card-footer">
                                     <a href="destinos.html" class="btn btn-primary">Ver más</a>
                                     <div class="flex">
-                                        <p class="text-primary">€1650</p>
+                                        <p class="text-primary">€250</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100" >
+                        <img src="img/sidney.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <div class="flex">
+                                <h5 class="card-title">Sídney, Australia <span class="badge text-bg-info">Popular</span></h5>
+                                <p>Visita la icónica Ópera de Sídney, surfea en Bondi Beach y descubre los paisajes únicos del continente australiano.</p>
+                            </div>
+                            <div class="flex">
+                                <p>Valoracion</p>
+                            </div>
+                            <div class="flex">
+                                <div class="card-footer">
+                                    <a href="destinos.html" class="btn btn-primary">Ver más</a>
+                                    <div class="flex">
+                                        <p class="text-primary">€1200</p>
                                     </div>
                                 </div>
                             </div>
@@ -204,8 +234,8 @@
                         <img src="img/islandia.jpg" class="card-img-top" alt="...">
                         <div class="card-body">
                             <div class="flex">
-                                <h5 class="card-title">Reikiavik, Islandia <span class="badge text-bg-secondary">Aventura</span></h5>
-                                <p>Auroras boreales, glaciares y paisajes volcánicos únicos en el mundo</p>
+                                <h5 class="card-title">Florencia, Italia <span class="badge text-bg-warning">30% Descuento</span></h5>
+                                <p>Sumérgete en la cuna del Renacimiento. Pasea por el Ponte Vecchio y maravíllate con la arquitectura de la Piazza del Duomo</p>
                             </div>
                             <div class="flex">
                                 <p>Valoracion</p>
@@ -214,29 +244,7 @@
                                 <div class="card-footer">
                                     <a href="destinos.html" class="btn btn-primary">Ver más</a>
                                     <div class="flex">
-                                        <p class="text-primary">€1650</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card h-100" >
-                        <img src="img/islandia.jpg" class="card-img-top" alt="...">
-                        <div class="card-body">
-                            <div class="flex">
-                                <h5 class="card-title">Reikiavik, Islandia <span class="badge text-bg-secondary">Aventura</span></h5>
-                                <p>Auroras boreales, glaciares y paisajes volcánicos únicos en el mundo</p>
-                            </div>
-                            <div class="flex">
-                                <p>Valoracion</p>
-                            </div>
-                            <div class="flex">
-                                <div class="card-footer">
-                                    <a href="destinos.html" class="btn btn-primary">Ver más</a>
-                                    <div class="flex">
-                                        <p class="text-primary">€1650</p>
+                                        <p class="text-primary">€450</p>
                                     </div>
                                 </div>
                             </div>
@@ -245,16 +253,18 @@
                 </div>
             </div>
         </div>
+        <br>
+        <div class="text-center">
+            <button type="button" class="btn btn-lg btn-danger" data-bs-toggle="popover" data-bs-title="Granujilla" data-bs-content="Has picado">Acepta las cookies</button>
+        </div>
         
-        
-        
-        
-        
-        
-        
-        
-        
-        
+        <br>
+        <div class="card-footer text-center bg-transparent border-0">
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalVerMas">
+                Ver más
+            </button>
+        </div>
+        <br>
         <div class="container-fluid">
             <div class="text-center">
                 <h1>Lo que dicen nuestros clientes</h1>
@@ -266,15 +276,15 @@
                         <div class="card-body">
                             <div class="flex">
                                 <img src="img/usuario.jpg" class="circulo">
-                                <p class="nombre">Eustaquio</p>
-                                <p>Viaje a Portugal</p>
+                                <p class="nombre">Paco Martinez</p>
+                                <p>(Viaje a Florencia)</p>
                                 <i class="bi bi-star-fill icono3"></i>
                             </div>
                             <div class="flex">
                                 <div class="card-footer">
-                                    <p>Una experiencia inolvidable. La organizacion fue perfecta y el servcio excelente.<br>
-                                        Volvere a
-                                        viajar con ellos
+                                    <p>
+                                        <span class="badge text-bg-info">Cultura</span>
+                                        Florencia superó todas mis expectativas. La guía que nos proporcionó la agencia para visitar la Galería Uffizi fue clave para aprovechar el tiempo. Una organización de 10.
                                     </p>
                                 </div>
                             </div>
@@ -287,38 +297,36 @@
                         <div class="card-body">
                             <div class="flex">
                                 <img src="img/usuario.jpg" class="circulo">
-                                <p class="nombre">Eustaquio</p>
-                                <p>Viaje a Portugal</p>
+                                <p class="nombre">Marc Torres</p>
+                                <p>(Viaje a Sídney)</p>
                                 <i class="bi bi-star-fill icono3"></i>
-        
                             </div>
                             <div class="flex">
                                 <div class="card-footer">
-                                    <p>Una experiencia inolvidable. La organizacion fue perfecta y el servcio excelente.<br>
-                                        Volvere a
-                                        viajar con ellos
+                                    <p>
+                                        <span class="badge text-bg-success">Aventura</span>
+                                        Increíble viaje de aventura. Gracias a 'Destinos del mundo' pude surfear en Bondi Beach sin preocuparme por el transporte o el equipo. Todo estaba listo al llegar.
+                                        Las próximas vacaciones con ellos.
                                     </p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-        
                 <div class="col">
                     <div class="card">
                         <div class="card-body">
                             <div class="flex">
                                 <img src="img/usuario.jpg" class="circulo">
-                                <p class="nombre">Eustaquio</p>
-                                <p>Viaje a Portugal</p>
+                                <p class="nombre">Elena Rodriguez</p>
+                                <p>(Viaje a Madrid)</p>
                                 <i class="bi bi-star-fill icono3"></i>
-        
                             </div>
                             <div class="flex">
                                 <div class="card-footer">
-                                    <p>Una experiencia inolvidable. La organizacion fue perfecta y el servcio excelente.<br>
-                                        Volvere a
-                                        viajar con ellos
+                                    <p>
+                                        <span class="badge text-bg-info">Ciudad</span>
+                                        Hicimos un tour gastronómico por Madrid y fue fantástico. La atención al cliente es inmediata y personalizada. Sin duda repetiré para mis próximas vacaciones.
                                     </p>
                                 </div>
                             </div>
@@ -418,7 +426,7 @@
                     </div>
 
                     <div class="modal-body">
-                        <form  action="mailto:agarciatrivino07@gmail.com" method="post" enctype="text/plain" >
+                        <form  action="#" method="post" enctype="text/plain" >
                             <div class="mb-3">
                                 <label for="recipient-name" class="col-form-label">Nombre completo:</label>
                                 <input type="text" placeholder="Nombre y apellidos" name="usuario_nombre" class="form-control" id="recipient-name" required>
@@ -462,5 +470,43 @@
                 </div>
             </div>
         </div>
+        
+
+
+
+
+
+        <div class="modal fade" id="modalVerMas" tabindex="-1" aria-labelledby="modalVerMasLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalVerMasLabel">Detalles del Destino</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Aquí puedes encontrar información detallada sobre el itinerario, los hoteles incluidos y las actividades recomendadas para este viaje.</p>
+                        <ul>
+                            <li>Vuelos ida y vuelta incluidos.</li>
+                            <li>Alojamiento en hoteles de 4 estrellas.</li>
+                            <li>Guía turístico local en español.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary">Descargar PDF</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
     </body>
+
+    <script>
+        // Esto busca todos los elementos con data-bs-toggle="popover" y los activa
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+    </script>
+    
 </html>

@@ -22,23 +22,29 @@
     
     <body class="m-0 border-0 bd-example m-0 border-0">
         <header class="sticky-top">
-            <nav class="navbar bg-primary bg-tertiary ">
-                <nav class="navbar-brand m-2">
-                    <i class="bi bi-airplane icono"></i>
-                    <span class="navbar-brand h1 text-white">Destinos del mundo</span>
-                </nav>
-                <nav class="navbar-brand">
-                    <div class="container-fluid">
-                        <a class="navbar-brand text-white" href="index.html">Inicio</a>
-                        <a class="navbar-brand text-white" href="destinos.html">Destinos</a>
-                        <a class="navbar-brand text-white" href="contacto.html">Contacto</a>
-                        <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#exampleModal"
-                            data-bs-whatever="">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+                <div class="container-fluid">
+                    <a class="navbar-brand fw-bold">
+                        <i class="bi bi-airplane icono"></i>
+                        Destinos del mundo
+                    </a>
+                    
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                        </ul>
+                        <button class="btn btn-warning ms-lg-3" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                            <i class="bi bi-calendar-week"></i>
                             Reservar ahora
-                            <i class="bi bi-calendar-check icono2"></i>
                         </button>
                     </div>
-                </nav>
+                </div>
             </nav>
         </header>
         <nav class="navbar-brand mb-9 m-0  bg-primary">
@@ -49,7 +55,7 @@
                 <p class="parrafo">Encuentra tu próxima aventura</p>
             </div>
         </nav>
-        <section>
+        <section class="py-4 bg-light">
             <div class="container-fluid">
                 <div class="row">
                     <div class="col">
@@ -100,99 +106,101 @@
         <hr>
         
         <h1>Comparativa de paquetes</h1>
-        <table class="table table-striped table-hover">
-            <tr>
-                <th>Destino</th>
-                <th>Duración</th>
-                <th>Alojamiento</th>
-                <th>Vuelo</th>
-                <th>Comidas</th>
-                <th>Precio</th>
-                <th>Acción</th>
-            </tr>
-            <tr>
-                <td>Paris, Francia <span class="badge text-bg-danger">New</span></td>
-                <td>7 días</td>
-                <td>Hotel 4 ★</td>
-                <td>Incluido</td>
-                <td>Desayuno</td>
-                <td class="text-primary">€840</td>
-        
-                <td>
-                    <button type="submit" class="btn btn-primary">
-                        Reservar
-                    </button>
-                </td>
-            </tr>
-            <tr>
-                <td>Phuket, Tailandia <span class="badge text-bg-success">Oferta</span></td>
-                <td>10 días</td>
-                <td>Resort 5 ★</td>
-                <td>Incluido</td>
-                <td>Media pensión</td>
-                <td class="text-primary">€950</td>
-                <td>
-                    <button type="submit" class="btn btn-primary">
-                        Reservar
-                    </button>
-                </td>
-        
-            </tr>
-            <tr>
-                <td>Reikiavik, Islandia</td>
-                <td>5 días</td>
-                <td>Hotel 3 ★</td>
-                <td>Incluido</td>
-                <td>Solo alojamiento</td>
-                <td class="text-primary">€1450</td>
-                <td>
-                    <button type="submit" class="btn btn-primary">
-                        Reservar
-                    </button>
-                </td>
-        
-            </tr>
-            <tr>
-                <td>Tokio, Japón <span class="badge text-bg-info">New</span></td>
-                <td>12 días</td>
-                <td>Hotel 4 ★</td>
-                <td>Incluido</td>
-                <td>Desayuno</td>
-                <td class="text-primary">€1650</td>
-                <td>
-                    <button type="submit" class="btn btn-primary">
-                        Reservar
-                    </button>
-                </td>
-            </tr>
-            <tr>
-                <td>Maldivas <span class="badge text-bg-warning">New</span></td>
-                <td>8 días</td>
-                <td>Villa 5 ★</td>
-                <td>Bussiness Class</td>
-                <td>Todo incluido</td>
-                <td class="text-primary">€2000</td>
-                <td>
-                    <button type="submit" class="btn btn-primary">
-                        Reservar
-                    </button>
-                </td>
-            </tr>
-            <tr>
-                <td>Machu Picchu, Perú</td>
-                <td>9 días</td>
-                <td>Hotel 3 ★</td>
-                <td>Incluido</td>
-                <td>Desayuno</td>
-                <td class="text-primary">€1100</td>
-                <td>
-                    <button type="submit" class="btn btn-primary">
-                        Reservar
-                    </button>
-                </td>
-        
-            </tr>
-        </table>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <tr>
+                    <th>Destino</th>
+                    <th>Duración</th>
+                    <th>Alojamiento</th>
+                    <th>Vuelo</th>
+                    <th>Comidas</th>
+                    <th>Precio</th>
+                    <th>Acción</th>
+                </tr>
+                <tr>
+                    <td>Paris, Francia <span class="badge text-bg-danger">New</span></td>
+                    <td>7 días</td>
+                    <td>Hotel 4 ★</td>
+                    <td>Incluido</td>
+                    <td>Desayuno</td>
+                    <td class="text-primary">€840</td>
+            
+                    <td>
+                        <button type="submit" class="btn btn-primary">
+                            Reservar
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Phuket, Tailandia <span class="badge text-bg-success">Oferta</span></td>
+                    <td>10 días</td>
+                    <td>Resort 5 ★</td>
+                    <td>Incluido</td>
+                    <td>Media pensión</td>
+                    <td class="text-primary">€950</td>
+                    <td>
+                        <button type="submit" class="btn btn-primary">
+                            Reservar
+                        </button>
+                    </td>
+            
+                </tr>
+                <tr>
+                    <td>Reikiavik, Islandia</td>
+                    <td>5 días</td>
+                    <td>Hotel 3 ★</td>
+                    <td>Incluido</td>
+                    <td>Solo alojamiento</td>
+                    <td class="text-primary">€1450</td>
+                    <td>
+                        <button type="submit" class="btn btn-primary">
+                            Reservar
+                        </button>
+                    </td>
+            
+                </tr>
+                <tr>
+                    <td>Tokio, Japón <span class="badge text-bg-info">New</span></td>
+                    <td>12 días</td>
+                    <td>Hotel 4 ★</td>
+                    <td>Incluido</td>
+                    <td>Desayuno</td>
+                    <td class="text-primary">€1650</td>
+                    <td>
+                        <button type="submit" class="btn btn-primary">
+                            Reservar
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Maldivas <span class="badge text-bg-warning">New</span></td>
+                    <td>8 días</td>
+                    <td>Villa 5 ★</td>
+                    <td>Bussiness Class</td>
+                    <td>Todo incluido</td>
+                    <td class="text-primary">€2000</td>
+                    <td>
+                        <button type="submit" class="btn btn-primary">
+                            Reservar
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Machu Picchu, Perú</td>
+                    <td>9 días</td>
+                    <td>Hotel 3 ★</td>
+                    <td>Incluido</td>
+                    <td>Desayuno</td>
+                    <td class="text-primary">€1100</td>
+                    <td>
+                        <button type="submit" class="btn btn-primary">
+                            Reservar
+                        </button>
+                    </td>
+            
+                </tr>
+            </table>
+        </div>
 
 
 
@@ -286,7 +294,7 @@
                     </div>
 
                     <div class="modal-body">
-                        <form  action="mailto:agarciatrivino07@gmail.com" method="post" enctype="text/plain" >
+                        <form  action="#" method="post" enctype="text/plain" >
                             <div class="mb-3">
                                 <label for="recipient-name" class="col-form-label">Nombre completo:</label>
                                 <input type="text" placeholder="Nombre y apellidos" name="usuario_nombre" class="form-control" id="recipient-name" required>

@@ -24,25 +24,29 @@
 
     <body class="m-0 border-0 bd-example m-0 border-0">
         <header class="sticky-top">
-            <nav class="navbar  bg-primary bg-tertiary">
-                <div>
-                    <nav class="navbar-brand">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+                <div class="container-fluid">
+                    <a class="navbar-brand fw-bold">
                         <i class="bi bi-airplane icono"></i>
-                        <span class="navbar-brand mb-0 h1 text-white">Destinos del mundo</span>
-                    </nav>
-                </div>
-                <nav class="navbar-brand">
-                    <div class="container-fluid">
-                        <a class="navbar-brand text-white" href="index.html">Inicio</a>
-                        <a class="navbar-brand text-white" href="destinos.html">Destinos</a>
-                        <a class="navbar-brand text-white" href="contacto.html">Contacto</a>
-                        <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#exampleModal"
-                            data-bs-whatever="">
+                        Destinos del mundo
+                    </a>
+                    
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="menuPrincipal">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                        </ul>
+                        <button class="btn btn-warning ms-lg-3" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                            <i class="bi bi-calendar-week"></i>
                             Reservar ahora
-                            <i class="bi bi-calendar-check icono2"></i>
                         </button>
                     </div>
-                </nav>
+                </div>
             </nav>
         </header>
 
@@ -165,7 +169,7 @@
                         
                             </div>
                             <div class="mb-2">
-                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d48518.435144176554!2d-3.674040976162735!3d40.53270258352097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422c5a19ff0af9%3A0xf46192b7b31372ca!2sAlcobendas%2C%20Madrid!5e0!3m2!1ses!2ses!4v1771933812298!5m2!1ses!2ses" width="450" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d48518.435144176554!2d-3.674040976162735!3d40.53270258352097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422c5a19ff0af9%3A0xf46192b7b31372ca!2sAlcobendas%2C%20Madrid!5e0!3m2!1ses!2ses!4v1771933812298!5m2!1ses!2ses" width="450" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-100">
                                 </iframe>
                             </div>
                         </div>
