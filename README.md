@@ -1,16 +1,35 @@
-### Proyect from development enviroments
+# ✈️ Travel Project: Development Environments
+
+¡Bienvenido a mi proyecto final de Entornos de Desarrollo! Esta es una plataforma web de viajes diseñada para explorar, planificar y reservar aventuras inolvidables.
+<p align="right">
+  
+  > By Axel García 
+
+</p>
+
+
+<p align="center">
+  <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow@2x.png" alt="Bootstrap Logo" width="150">
+</p>
+
+---
+
+## 📝 Sobre el Proyecto
+
+El objetivo de este trabajo es crear una experiencia de usuario fluida y visualmente atractiva para una agencia de viajes. La web permite:
+
+* **Explorar destinos:** Visualiza nuestra selección de viajes organizados.
+* **Gestión de reservas:** Sistema intuitivo para asegurar tu plaza.
+* **Interactividad:** ¡Cuidado! Casi todos los botones esconden alguna **sorpresa** o funcionalidad especial.
+* **Información detallada:** Solicita datos específicos sobre cualquier paquete turístico.
+
+## 🛠️ Tecnologías Utilizadas
+
+Para el desarrollo de esta interfaz, el pilar fundamental ha sido **Bootstrap 5**, asegurando que la web sea responsiva y moderna.
+
 ```python
-def hello() {
-  print('f "Hello, Bootstrap")
-}
+def hello():
+    print("Hello, Bootstrap")
+
+hello()
 ```
-![](https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow@2x.png)
- > By Axel Garcia
-
-The BootStrap proyect from development environments, consists in create a web page, with styles from the page Bootstrap here is the link from the page bootstrap 
-<br>
-[Bootstrap](https://getbootstrap.com)
-
-This proyect is the result apply my knowledge acquired in this module.
-
-The proyect consist in create a webpage for travel. Here you can buy the tickets, and get information about the prices about the places.
