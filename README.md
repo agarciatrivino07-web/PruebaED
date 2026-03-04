@@ -11,6 +11,6 @@ The BootStrap proyect from development environments, consists in create a web pa
 <br>
 [Bootstrap](https://getbootstrap.com)
 
-This proyect will is the result apply my knowledge acquired in this module.
+This proyect is the result apply my knowledge acquired in this module.
 
 The proyect consist in create a webpage for travel. Here you can buy the tickets, and get information about the prices about the places.
